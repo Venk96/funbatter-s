@@ -1,0 +1,6 @@
+{
+  "name": "Funbatter's",
+  "description": "Artisanal Christmas plum cakes, assorted cookie boxes, tiramisu, sticky toffee pudding, and festive hampers baked fresh daily by Funbatter by uthayanela.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

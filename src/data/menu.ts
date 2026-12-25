@@ -81,9 +81,8 @@ export function getCookieBoxActivePrice(now: Date = new Date()): {
 const cookieBoxPricing = getCookieBoxActivePrice();
 
 /**
- * Complete menu extracted verbatim from:
- * 1) /public/assets/aistudio/fun_batter_d61a5de3.pdf (2026 Christmas menu)
- * 2) /public/assets/aistudio/Diwali_hampers_ffd9c9ef.jpeg (2026 Diwali hamper)
+ * Complete menu extracted verbatim from the Funbatter's 2026 Christmas menu PDF
+ * and 2026 Diwali hamper flyer (optimized product photos stored in /public/assets/products/).
  */
 export const MENU_ITEMS: MenuItem[] = [
   {
